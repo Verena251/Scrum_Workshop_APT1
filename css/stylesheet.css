@@ -3,5 +3,17 @@ body {
     font-family: "Trebuchet MS", sans-serif;
 }
 .navbar-brand {
-    margin-left: 20px;
+    margin-left: 20px !important;
+}
+
+.link_1 {
+    background-color: #FF0000;
+    color: white;
+}
+.link_2 {
+    background-color: #405DE6;
+    color: white;
+}
+.link_3 {
+    background-color: #833AB4
 }
