@@ -30,27 +30,27 @@ function toggleClassCorrection(element) {
 
 function validateCorrect(countWrong, textFieldID) {
     if (countWrong > 0) {
-        var endString = " falsche Antworten!";
-        if (countWrong == 1) {
-            endString = " falsche Antwort!";
-        }
+        var endString = " falsche " + getSingularPluralAntwort(countWrong) + "!";
         setText(textFieldID, "Aufgabe falsch beantwortet! " + countWrong + endString);
     } else {
-        setText(textFieldID, "Aufgabe richtig beantwortet");
+        setText(textFieldID, "Aufgabe richtig beantwortet!");
     }
 }
 
 function submitAnswer(element, questionClassName, textFieldID) {
     const questions = document.getElementsByClassName(questionClassName);
-    var atLeastOneSelected = false;
+    var amountCorrect = 0;
+    var amountSelected = 0;
     for (let j = 0; j < questions.length; j++) {
         const item = questions.item(j);
         if (item.classList.contains(BTN_SELECTED)) {
-            atLeastOneSelected = true;
-            break;
+            amountSelected++;
+        }
+        if (item.classList.contains(CORRECT)) {
+            amountCorrect++;
         }
     }
-    if (atLeastOneSelected) {
+    if (amountSelected == amountCorrect) {
         element.classList.toggle(BTN_SELECTED);
         element.classList.toggle(BTN_UNSELECTED);
         if (element.classList.contains(BTN_SELECTED)) {
@@ -74,9 +74,19 @@ function submitAnswer(element, questionClassName, textFieldID) {
             }
             element.innerHTML=SUBMIT;
         }  
-    }   
+    } else {
+        setText(textFieldID, "Bitte genau " + amountCorrect + " " + getSingularPluralAntwort(amountCorrect) + " angeben!");
+    }
 }
 
 function setText(textFieldID, text) {
     document.getElementById(textFieldID).innerHTML=text;
+}
+
+function getSingularPluralAntwort(amount) {
+    var antwort = "Antworten";
+    if (amount == 1) {
+        antwort = "Antwort";
+    }
+    return antwort;
 }
