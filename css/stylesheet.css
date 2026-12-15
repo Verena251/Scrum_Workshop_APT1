@@ -2,3 +2,6 @@ body {
     background-color:  #f4f6f9;
     font-family: "Trebuchet MS", sans-serif;
 }
+.navbar-brand {
+    margin-left: 20px;
+}
