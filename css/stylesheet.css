@@ -3,5 +3,5 @@ body {
     font-family: "Trebuchet MS", sans-serif;
 }
 .navbar-brand {
-    margin-left: 20px;
+    margin-left: 20px !important;
 }
