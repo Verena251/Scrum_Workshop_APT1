@@ -39,7 +39,36 @@
     <p>
         Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatum, nihil aperiam! Reprehenderit quae ratione odio consectetur eveniet quis fugiat porro quisquam error doloremque facilis atque, possimus aliquam ipsam dignissimos eaque nemo consequuntur nostrum. Eligendi suscipit illum quas beatae at quisquam.
     </p>
-    <div id="inhalt" class="border rounded p-5 text-center text-muted">Hier kommt später der Inhalt hin.</div> 
+    <div id="i1" class="border rounded p-5">
+        <div id="t1">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div id="q1">
+            <div>
+                <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">One</button>
+                <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">Two</button>
+                <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">Three</button>
+                <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">Four</button>
+            </div>
+            <p class="q-text">Text</p>
+            <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+        </div>
+    </div> 
+    <div id="i2" class="border rounded p-5">
+        <div id="t2">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div id="q2">
+            <div>
+                <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">One</button>
+                <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">Two</button>
+                <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">Three</button>
+                <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">Four</button>
+            </div>
+            <p class="q-text">Text</p>
+            <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+        </div>
+    </div> 
 </div>
 
  <!-- Text und leeres DIV -->
@@ -51,6 +80,7 @@
     </div>
 </div>
 
+<script src="../js/script_multiple_choice.js"></script>
 
 </body>
 </html>
