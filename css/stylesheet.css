@@ -1,5 +1,5 @@
 body {
-    background-color:  #f4f6f9;
+    background-color:  #F4F1DE !important;
     font-family: "Trebuchet MS", sans-serif;
 }
 .navbar-brand {
@@ -16,4 +16,34 @@ body {
 }
 .link_3 {
     background-color: #833AB4
+}
+
+
+/* Farbdesign:
+schieferblau: #3D405B (Textfarbe)
+dunkles Petrol: #264653 (Headerfarbe)
+helles Petrol: #2A9D8F (Buttonfarbe)
+sandgelb: #E9C46A (Hervorhebung)
+cremeweiß: #F4F1DE (Hintergrundfarbe)
+*/  
+
+.navbar {
+    background-color: #264653 !important;
+    .navbar-brand {
+        color: #FFFFFF !important;
+    }
+    .nav-item {
+        color: #FFFFFF !important;
+    }
+}
+.card {
+    background-color: #FFFFFF !important;
+    color: #264653 !important;
+    border: none !important;
+    border-top: 10px solid #2A9D8F  !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;    .btn {
+        background-color: #2A9D8F !important;
+        color: #FFFFFF !important;
+    }
 }
