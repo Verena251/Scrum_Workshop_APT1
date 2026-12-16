@@ -40,8 +40,9 @@ cremeweiß: #F4F1DE (Hintergrundfarbe)
     border: none !important;
     border-top: 10px solid #2A9D8F  !important;
     border-radius: 12px !important;
-    overflow: hidden !important;    .btn {
+    overflow: hidden !important;    
+}
+ .btn {
         background-color: #2A9D8F !important;
         color: #FFFFFF !important;
     }
-}
