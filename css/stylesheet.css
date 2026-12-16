@@ -2,9 +2,6 @@ body {
     background-color:  #F4F1DE !important;
     font-family: "Trebuchet MS", sans-serif;
 }
-.navbar-brand {
-    margin-left: 20px !important;
-}
 
 .link_1 {
     background-color: #FF0000;
@@ -31,6 +28,7 @@ cremeweiß: #F4F1DE (Hintergrundfarbe)
     background-color: #264653 !important;
     .navbar-brand {
         color: #FFFFFF !important;
+        margin-left: 20px !important;
     }
     .nav-item {
         color: #FFFFFF !important;
