@@ -2,13 +2,18 @@ const BTN_UNSELECTED = "btn-primary";
 const BTN_SELECTED = "btn-secondary";
 const BTN_CORRECT = "btn-success";
 const BTN_WRONG = "btn-danger";
-const SUBMIT = "Submit";
-const REVERT = "Revert";
-const WRONG = "wrong";
-const CORRECT = "correct";
+const STRING_SUBMIT = "Submit";
+const STRING_REVERT = "Revert";
+const STRING_WRONG = "wrong";
+const STRING_CORRECT = "correct";
+const CLASS_SUBMIT = ".q-sub";
+const TEXT_CLASS = ".q-text";
+const CLASS_QUESTION = ".question";
 
-function toggleClass(element, submitor) {
-    if (document.getElementById(submitor).classList.contains(BTN_UNSELECTED)) {
+function toggleClass(element) {
+    const holderDiv = element.parentElement.parentElement;
+    const submitBTN = holderDiv.querySelector(CLASS_SUBMIT);
+    if (submitBTN?.classList.contains(BTN_UNSELECTED)) {
         toggleClassIntern(element.classList);
     }
 }
@@ -19,10 +24,10 @@ function toggleClassIntern(elementCL) {
 }
 
 function toggleClassCorrection(elementCL) {
-    if (elementCL.contains(CORRECT)) {
+    if (elementCL.contains(STRING_CORRECT)) {
         elementCL.toggle(BTN_CORRECT);
         return 0;
-    } else if (elementCL.contains(WRONG)) {
+    } else if (elementCL.contains(STRING_WRONG)) {
         elementCL.toggle(BTN_WRONG);
         return 1;
     }
@@ -37,16 +42,18 @@ function validateCorrect(amountWrong, textFieldID) {
     }
 }
 
-function submitAnswer(element, questionClassName, textFieldID) {
-    const questions = document.getElementsByClassName(questionClassName);
+function submitAnswer(element) {
+    const holderDiv = element.parentElement;
+    const questions = holderDiv.querySelectorAll(CLASS_QUESTION);
+    const textField = holderDiv.querySelector(TEXT_CLASS);
     var amountCorrect = 0;
     var amountSelected = 0;
     for (let j = 0; j < questions.length; j++) {
-        const item = questions.item(j);
-        if (item.classList.contains(BTN_SELECTED)) {
+        const itemCL = questions.item(j).classList;
+        if (itemCL.contains(BTN_SELECTED)) {
             amountSelected++;
         }
-        if (item.classList.contains(CORRECT)) {
+        if (itemCL.contains(STRING_CORRECT)) {
             amountCorrect++;
         }
     }
@@ -54,16 +61,16 @@ function submitAnswer(element, questionClassName, textFieldID) {
         element.classList.toggle(BTN_SELECTED);
         element.classList.toggle(BTN_UNSELECTED);
         if (element.classList.contains(BTN_SELECTED)) {
-            element.innerHTML=handleSubmit(questions, textFieldID);
+            element.innerHTML=handleSubmit(questions, textField);
         } else if (element.classList.contains(BTN_UNSELECTED)) {
-            element.innerHTML=handleRevert(questions, textFieldID);
+            element.innerHTML=handleRevert(questions, textField);
         }  
     } else {
-        setText(textFieldID, "Bitte genau " + amountCorrect + " " + getSingularPluralAntwort(amountCorrect) + " angeben!");
+        setText(textField, "Bitte genau " + amountCorrect + " " + getSingularPluralAntwort(amountCorrect) + " angeben!");
     }
 }
 
-function handleSubmit(questions, textFieldID) {
+function handleSubmit(questions, textField) {
     var amountWrong = 0;
     for (let i = 0; i < questions.length; i++) {
         const itemCL = questions.item(i).classList;
@@ -71,24 +78,24 @@ function handleSubmit(questions, textFieldID) {
             amountWrong += toggleClassCorrection(itemCL);
         }
     }
-    validateCorrect(amountWrong, textFieldID);
-    return REVERT;
+    validateCorrect(amountWrong, textField);
+    return STRING_REVERT;
 }
 
-function handleRevert(questions, textFieldID) {
+function handleRevert(questions, textField) {
     for (let i = 0; i < questions.length; i++) {
         const itemCL = questions.item(i).classList;
         if (itemCL.contains(BTN_SELECTED)) {
             toggleClassCorrection(itemCL);
             toggleClassIntern(itemCL);
-            setText(textFieldID, "Text");
+            setText(textField, "Text");
         }
     }
-    return SUBMIT;
+    return STRING_SUBMIT;
 }
 
-function setText(textFieldID, text) {
-    document.getElementById(textFieldID).innerHTML=text;
+function setText(textField, text) {
+    textField.innerHTML=text;
 }
 
 function getSingularPluralAntwort(amount) {
