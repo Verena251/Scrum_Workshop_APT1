@@ -14,9 +14,10 @@ const BTN_UNSELECTED = "btn-primary";
 const BTN_SELECTED = "btn-secondary";
 const BTN_CORRECT = "btn-success";
 const BTN_WRONG = "btn-danger";
-// Button-Display-Texte
-const STRING_SUBMIT = "Submit";
-const STRING_REVERT = "Revert";
+// Element-Display-Texte
+const STRING_SUBMIT = "Prüfen";
+const STRING_REVERT = "Zurücksetzen";
+const STRING_TEXT_EMPTY = "";
 // Logische Namen zu Auswertung (Klassen im html)
 const STRING_WRONG = "wrong";
 const STRING_CORRECT = "correct";
@@ -152,7 +153,7 @@ function handleRevert(questions, textField) {
         if (itemCL.contains(BTN_SELECTED)) {
             toggleClassCorrection(itemCL);
             toggleClassIntern(itemCL);
-            setText(textField, "Text");
+            setText(textField, STRING_TEXT_EMPTY);
         }
     }
     return STRING_SUBMIT;
