@@ -250,18 +250,16 @@
         </div>
         <div id="i2" class="border rounded p-5">
             <div id="t2">
-                <p>Hier kommt die Frage hin.</p>
+                <p>Welche Aufgabe hat das Mainboard?</p>
             </div>
             <div id="q2">
-                <div>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">One</button>
+                <div class="btn-group-vertical">
                     <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Two</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Three</button>
+                        onclick="toggleClass(this)">Es speichert dauerhaft alle Dateien des Computers.</button>
                     <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Four</button>
+                        onclick="toggleClass(this)">Es verbindet alle Komponenten miteinander.</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Es wandelt Wechselspannung in Gleichspannung um.</button>
                 </div>
                 <p class="q-text">Text</p>
                 <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>

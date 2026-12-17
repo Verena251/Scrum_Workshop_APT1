@@ -54,3 +54,10 @@ cremeweiß: #F4F1DE (Hintergrundfarbe)
 .col-sm-6 {
     width: 33%;
 }
+.btn-group-vertical {
+    gap: 10px;
+}
+.question {
+    border: none;
+    text-align: left;
+}
