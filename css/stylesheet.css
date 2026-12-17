@@ -3,6 +3,9 @@ body {
     font-family: "Trebuchet MS", sans-serif;
 }
 
+/*
+Design für die 3 Buttons im thema_template.html
+*/
 .link_1 {
     background-color: #FF0000;
     color: white;
@@ -24,6 +27,9 @@ sandgelb: #E9C46A (Hervorhebung)
 cremeweiß: #F4F1DE (Hintergrundfarbe)
 */  
 
+/*
+Passt das Design vom Header an
+*/
 .navbar {
     background-color: #264653 !important;
     .navbar-brand {
@@ -34,6 +40,10 @@ cremeweiß: #F4F1DE (Hintergrundfarbe)
         color: #FFFFFF !important;
     }
 }
+
+/*
+Passt die alle Kacheln an
+*/
 .card {
     background-color: #FFFFFF !important;
     color: #264653 !important;
@@ -47,16 +57,32 @@ cremeweiß: #F4F1DE (Hintergrundfarbe)
         color: #FFFFFF !important;
     }   
 }
+
+/*
+Passt einen der Bootstrap-Buttons an
+*/
 .btn-primary {
     background-color: #2A9D8F !important;
     color: #FFFFFF !important;
 }
+
+/*
+Sorgt dafür, dass in eine Row genau 3 Elemente visuell hineinpassen 
+*/
 .col-sm-6 {
     width: 33%;
 }
+
+/*
+Passt das Design für die Button-Group der Multiple-Choice-Fragen an
+*/
 .btn-group-vertical {
     gap: 10px;
 }
+
+/*
+Passt das Design der Buttons der Multiple-Choice-Fragen an
+*/
 .question {
     border: none;
     text-align: left;
