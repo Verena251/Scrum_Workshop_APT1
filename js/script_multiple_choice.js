@@ -1,4 +1,12 @@
 /**
+ * Diese Datei enthält eine Logik, welche auf Button-Clicks im html reagiert.
+ * Sie wertet für jeden Frageblock dabei automatisch und seperat aus, wie viele Antworten als Korrekt gelten, 
+ * sodass im html möglicht wenig Anpassungsbedarf besteht.
+ * Über das toggeln von Klassen werden die Buttons dann entsprechend visuell angepasst (Farbe ändert sich) 
+ * und eine Textausgabe gibt den Korrektheitsgrad der Eingabe aus.
+ */
+
+/**
  * Konstante Werte um Magic Strings zu vermeiden
  */
 // Button-Klassen
