@@ -231,18 +231,16 @@
         <h2>Fragen</h2>
         <div id="i1" class="border rounded p-5">
             <div id="t1">
-                <p>Hier kommt die Frage hin.</p>
+                <p>Welche Aufgabe hat das Mainboard?</p>
             </div>
             <div id="q1">
-                <div>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">One</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Two</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Three</button>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Four</button>
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">A) Es
+                        speichert dauerhaft alle Dateien des Computers.</button>
+                    <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">B) Es
+                        verbindet alle Komponenten miteinander.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">C) Es
+                        wandelt Wechselspannung in Gleichspannung um.</button>
                 </div>
                 <p class="q-text">Text</p>
                 <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
@@ -250,16 +248,61 @@
         </div>
         <div id="i2" class="border rounded p-5">
             <div id="t2">
-                <p>Welche Aufgabe hat das Mainboard?</p>
+                <p>Was ist die Aufgabe der CPU?</p>
             </div>
             <div id="q2">
                 <div class="btn-group-vertical">
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Es speichert dauerhaft alle Dateien des Computers.</button>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Es verbindet alle Komponenten miteinander.</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Es wandelt Wechselspannung in Gleichspannung um.</button>
+                    <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">A) Sie
+                        führt Berechnungen aus und verarbeitet Befehle.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">B) Sie
+                        speichert Daten dauerhaft auf einer Festplatte.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">C) Sie
+                        versorgt alle Komponenten mit Strom.</button>
+                </div>
+                <p class="q-text">Text</p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+            </div>
+        </div>
+        <div id="i3" class="border rounded p-5">
+            <div id="t3">
+                <p>Was passiert mit den Daten im RAM, wenn der Computer ausgeschaltet wird?</p>
+            </div>
+            <div id="q3">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">A) Sie
+                        werden automatisch auf der SSD gespeichert.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">B) Sie
+                        bleiben dauerhaft erhalten.</button>
+                    <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">C) Sie
+                        gehen verloren, da RAM ein flüchtiger Speicher ist.</button>
+                </div>
+                <p class="q-text">Text</p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+            </div>
+        </div>
+        <div id="i4" class="border rounded p-5">
+            <div id="t4">
+                <p>Welche Aufgabe hat die CMOS-Batterie auf dem Mainboard?</p>
+            </div>
+            <div id="q4">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">A) Sie versorgt die CPU dauerhaft mit Strom.</button>
+                    <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">B) Sie hält Uhrzeit und BIOS-Einstellungen bei Stromausfall.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">C) Sie speichert Programme und Dateien.</button>
+                </div>
+                <p class="q-text">Text</p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+            </div>
+        </div>
+        <div id="i5" class="border rounded p-5">
+            <div id="t5">
+                <p>Was bedeutet „full-modular“ bei einem Netzteil?</p>
+            </div>
+            <div id="q5">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">A) Alle Kabel können abgenommen werden.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">B) Das Netzteil besitzt besonders viel Leistung.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">C) Die Kabel sind fest mit dem Netzteil verbunden.</button>
                 </div>
                 <p class="q-text">Text</p>
                 <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
