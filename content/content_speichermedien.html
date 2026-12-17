@@ -69,47 +69,101 @@
             <!-- Hier kann das <div class="table-responsive border rounded-3"> rein -->
         </div>
     </div>
+
+      <!-- Multiple Choice  -->
     <div class="container py-4 border rounded p-5">
         <h2>Fragen</h2>
         <div id="i1" class="border rounded p-5">
             <div id="t1">
-                <p>Hier kommt die Frage hin.</p>
+                <p>Wofür wird NOR-Flash hauptsächlich eingesetzt?</p>
             </div>
             <div id="q1">
-                <div>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">One</button>
+                <div class="btn-group-vertical">
                     <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Two</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Three</button>
+                        onclick="toggleClass(this)">Zur Speicherung großer Videodateien</button>
                     <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Four</button>
+                        onclick="toggleClass(this)">Für Firmware</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Als mechanischer Festplattenspeicher.</button>
                 </div>
-                <p class="q-text">Text</p>
-                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
             </div>
         </div>
+
         <div id="i2" class="border rounded p-5">
             <div id="t2">
-                <p>Hier kommt die Frage hin.</p>
+                <p>Wie werden Daten bei optischen Speichermedien gelesen?</p>
             </div>
             <div id="q2">
-                <div>
+                <div class="btn-group-vertical">
                     <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">One</button>
+                        onclick="toggleClass(this)">Berührungslos mithilfe eines Lasers</button>
                     <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Two</button>
+                        onclick="toggleClass(this)">Durch magnetische Schreibköpfe</button>
                     <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Three</button>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Four</button>
+                        onclick="toggleClass(this)">Durch elektrische Kontakte auf der Speicheroberfläche</button>
                 </div>
-                <p class="q-text">Text</p>
-                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
             </div>
         </div>
-    </div>
+        
+              <div id="i3" class="border rounded p-5">
+            <div id="t3">
+                <p>Was ist ein Vorteil einer HDD</p>
+            </div>
+            <div id="q3">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Sie ist grundsätzlich schneller als eine SSD</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Sie bietet viel Speicherkapazität zu einem günstigen Preis</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Sie besitzt keine beweglichen Teile.</button>
+                </div>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
+            
+        </div>
+
+       </div>
+              <div id="i4" class="border rounded p-5">
+            <div id="t4">
+                <p>Was ist ein Vorteil einer SSD gegenüber einer HDD?</p>
+            </div>
+            <div id="q4">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Sie ist schneller, robuster und leiser</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Sie ist immer günstiger</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Sie speichert Daten ausschließlich magnetisch</button>
+                </div>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
+            </div>
+ 
+             </div>
+              <div id="i5" class="border rounded p-5">
+            <div id="t5">
+                <p>Welche der folgenden Möglichkeiten gehört zu den optischen Speichermedien?</p>
+            </div>
+            <div id="q5">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">USB-Stick</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">SSD</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Blu-ray Disc</button>
+                </div>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
+            </div>
+       
+</div>
     <!-- Externe Links -->
     <div class="container py-4">
         <h2>Weiterführende Links</h2>
