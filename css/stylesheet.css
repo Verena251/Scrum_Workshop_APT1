@@ -41,6 +41,7 @@ cremeweiß: #F4F1DE (Hintergrundfarbe)
     border-top: 10px solid #2A9D8F  !important;
     border-radius: 12px !important;
     overflow: hidden !important; 
+    min-height: 150px;
     .btn {
         background-color: #2A9D8F !important;
         color: #FFFFFF !important;
@@ -49,4 +50,7 @@ cremeweiß: #F4F1DE (Hintergrundfarbe)
 .btn-primary {
     background-color: #2A9D8F !important;
     color: #FFFFFF !important;
+}
+.col-sm-6 {
+    width: 33%;
 }
