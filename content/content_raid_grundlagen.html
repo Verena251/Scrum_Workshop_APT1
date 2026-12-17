@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAID-Grundlagen</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/stylesheet.css">
+</head>
+
+<body>
+    <!-- Hier ist der Header       -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#">Tools 2.0</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+                <a class="nav-item nav-link active" href="../index.html">Home <span
+                        class="visually-hidden">(current)</span></a>
+                <a class="nav-item nav-link" href="#">Thema_1</a>
+                <a class="nav-item nav-link" href="#">Thema_2</a>
+                <a class="nav-item nav-link" href="#">Thema_3</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Title-->
+    <div class="container py-4 border-bottom">
+        <h1>RAID-Grundlagen</h1>
+    </div>
+    <!-- Content-->
+    <div class="container py-4 border rounded p-5">
+        <h2>Begriffserklärung</h2>
+        <p>Ein RAID (Redundant Array of Independent Disks oder zu Deutsch: Redundante Anordnung unabhängiger
+            Festplatten) zielt darauf ab, Daten sicher zu speichern, ohne dass diese verloren gehen. Dabei verwendet das
+            RAID-System meist ein redundantes Verfahren.</p>
+    </div>
+    <div class="container py-4 border rounded p-5">
+        <h2>Speicherungstechniken</h2>
+        <b>Spiegelung</b>
+        <p>Bei der Spiegelung (engl. Mirroring) wird ein Datensatz AB komplett auf zwei verschiedenen Festplatten
+            abgespeichert. Beim Ausfall einer Platte gehen keine Informationen verloren, da der ganze Datensatz auch auf
+            der zweiten Platte vorhanden ist.</p>
+        <b>Streifen</b>
+        <p>Beim Streifen (engl. Striping) wird ein Datensatz AB aufgeteilt und auf mehrere aufeinanderfolgenden
+            Festplatten gespeichert. Beim Ausfall einer Platte sind alle Informationen verloren, da sämtliche Platten
+            benötigt werden um den Datensatz vollständig lesen zu können. Mit Streifen wird die Lese- und
+            Schreibgeschwindigkeit erhöht, da von mehreren Festplatten gleichzeitig gelesen werden kann.</p>
+        <b>Parität</b>
+        <p>Parität (engl. Parity) ergänzt jeden Streifen mit der Möglichkeit in einen Datensatz verlorene Informationen
+            wiederherzustellen. Ein Datensatz «AB» wird mit Streifen auf mehrere Platten verteilt. Auf einer
+            zusätzlichen Platte wird für jeden Streifen ein Paritätswert «P» errechnet. Fällt eine Platte aus, kann mit
+            Hilfe der Parität die fehlende Information errechnet werden.
+            Ein vereinfachtes Beispiel: Sie speichern auf zwei Festplatten je eine Zahl: 4 und 7. Auf der dritten
+            Paritätsplatte speichern Sie die Summe der beiden Zahlen: 11. Fällt eine der beiden Platten aus, können Sie
+            mit Hilfe der Summe die fehlende Zahl berechnen.</p>
+    </div>
+
+    <div class="container py-4 border rounded p-5">
+        <h2>RAID-Systeme</h2>
+        <b>RAID 0</b>
+        <p>Bei einem RAID 0 werden mindestens 2 Festplatten benötigt. Die Daten werden dabei auf mehrere Festplatten
+            verteilt, wenn eine Festplatte ausfällt, wären alle Daten verloren. Ein RAID 0 ist ein Verfahren ohne
+            irgendeinen Schutz vor Verlust, da aber von beiden Festplatten gleichzeitig gelesen werden kann, ist die
+            Lese- und Schreibgeschwindigkeit sehr hoch. Die Nutzungskapazität der verfügbaren Laufwerke beträgt
+            100%.<br>
+        <p> </p>
+        <b>Technik:</b> Streifen<br>
+        <b>Vorteil:</b> Extrem schnell<br>
+        <b>Nachteil:</b> Keine Ausfallsicherheit von Daten<br>
+        <b>Anwendungsbeispiel:</b> Laufwerk für Datenbankserver</p>
+        <b>RAID 1</b>
+        <p>Bei einem RAID 1 werden mindestens 2 Festplatten benötigt. Dieselben Daten werden dabei auf beiden
+            Festplatten gespeichert. Dies hat Vor- und Nachteile: Einerseits sind die Daten noch vorhanden, wenn eine
+            Festplatte ausfallen würde, andererseits braucht man die doppelte Anzahl Festplatten, weil die effektive
+            Speicherkapazität halbiert wird. Die Nutzungskapazität der verfügbaren Laufwerke beträgt daher 50%.
+
+        <p> </p>
+        <b>Technik:</b> Spiegelung<br>
+        <b>Vorteil:</b> Schnell mit Ausfallsicherheit<br>
+        <b>Nachteil:</b> Tiefe Nutzungskapazität<br>
+        <b>Anwendungsbeispiel:</b> Laufwerk für das Betriebssystem</p>
+
+        <b>RAID 5</b>
+        <p>Bei einem RAID 5 benötigt man mindestens 3 Festplatten. Die Daten werden auf alle Festplatten verteilt.
+            Zusätzlich wird ein Paritätswert errechnet und gespeichert. Wenn eine Festplatte ausfallen sollte, kann der
+            RAID-Kontroller anhand dieser Parität die fehlenden Daten errechnen. Dieses Verfahren benötigt zwar eine
+            Festplatte weniger als ein entsprechendes RAID 1 System, es muss aber für alle Daten eine Paritätswert
+            berechnet werden, was mehr Rechenleistung benötigt. Ein RAID 5-System kann aus maximal 16 Festplatten
+            bestehen. Die Nutzungskapazität der im RAID 5 verfügbaren Laufwerke beträgt 67% - 94% (Gesamtkapazität minus
+            1 Laufwerk).
+        <p> </p>
+        <b>Technik:</b> Streifen mit Parität<br>
+        <b>Vorteil:</b> Ausfallsicherheit<br>
+        <b>Nachteil:</b> Langsame Schreibgeschwindigkeit<br>
+        <b>Anwendungsbeispiel:</b> Laufwerke für Archivsysteme</p>
+
+        <b>RAID 10</b>
+        <p>Das RAID 10 vereint das RAID 0 und 1 miteinander. Dafür werden mindestens 4 Festplatten benötigt. Die Daten
+            werden zuerst mit Streifen in 2 Teile aufgeteilt (RAID 0) und anschliessend gespiegelt abgespeichert (2 x
+            RAID 1). Diese Variante überzeugt durch seine Geschwindigkeit, ist aber mit höheren Kosten verbunden. Die
+            Nutzungskapazität der verfügbaren Laufwerke beträgt 50%.
+
+        <p> </p>
+        <b>Technik:</b> Spiegelung, Streifen<br>
+        <b>Vorteil:</b> Sehr schnell mit Ausfallsicherheit<br>
+        <b>Nachteil:</b> Nutzungskapazität gering<br>
+        <b>Anwendungsbeispiel:</b> Laufwerke für virtuelle Server</p>
+    </div>
+
+    <!--  Fragen    -->
+    <div class="container py-4 border rounded p-5">
+        <h2>Fragen</h2>
+        <div id="i1" class="border rounded p-5">
+            <div id="t1">
+                <p>Hier kommt die Frage hin.</p>
+            </div>
+            <div id="q1">
+                <div>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">One</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Two</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Three</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Four</button>
+                </div>
+                <p class="q-text">Text</p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+            </div>
+        </div>
+        <div id="i2" class="border rounded p-5">
+            <div id="t2">
+                <p>Hier kommt die Frage hin.</p>
+            </div>
+            <div id="q2">
+                <div>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">One</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Two</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Three</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Four</button>
+                </div>
+                <p class="q-text">Text</p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+            </div>
+        </div>
+    </div>
+    <!-- Externe Links -->
+    <div class="container py-4">
+        <h2>Weiterführende Links</h2>
+        <div class="list-group">
+            <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-tools me-2"></i>TOOLS</a>
+            <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-youtube me-2"></i>YouTube</a>
+        </div>
+    </div>
+    <script src="../js/script_multiple_choice.js"></script>
+</body>
+
+</html>
