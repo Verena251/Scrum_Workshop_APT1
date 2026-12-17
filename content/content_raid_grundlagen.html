@@ -113,48 +113,103 @@
         <b>Anwendungsbeispiel:</b> Laufwerke für virtuelle Server</p>
     </div>
 
-    <!--  Fragen    -->
+      <!-- Multiple Choice  -->
     <div class="container py-4 border rounded p-5">
         <h2>Fragen</h2>
         <div id="i1" class="border rounded p-5">
             <div id="t1">
-                <p>Hier kommt die Frage hin.</p>
+                <p>Wie viele Festplatten werden mindestens für ein RAID 10 benötigt ?</p>
             </div>
             <div id="q1">
-                <div>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">One</button>
+                <div class="btn-group-vertical">
                     <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Two</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Three</button>
+                        onclick="toggleClass(this)">2 Festplatten</button>
                     <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Four</button>
+                        onclick="toggleClass(this)">3 Festplatten</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">4 Festplatten</button>
                 </div>
-                <p class="q-text">Text</p>
-                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
             </div>
         </div>
+
         <div id="i2" class="border rounded p-5">
             <div id="t2">
-                <p>Hier kommt die Frage hin.</p>
+                <p>Welche Kombination von Techniken verwendet RAID 10?</p>
             </div>
             <div id="q2">
-                <div>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">One</button>
+                <div class="btn-group-vertical">
                     <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Two</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Three</button>
+                        onclick="toggleClass(this)">Nur Parität</button>
                     <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Four</button>
+                        onclick="toggleClass(this)">Streifen und Spiegelung</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Ausschließlich Spiegelung</button>
                 </div>
-                <p class="q-text">Text</p>
-                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
+            </div>
+
+        </div>
+             <div id="i3" class="border rounded p-5">
+            <div id="t3">
+                <p>Was passiert bei RAID 0?</p>
+            </div>
+            <div id="q3">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Die Daten werden gespiegelt und sind dadurch geschützt</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Die Daten werden auf mehrere Festplatten verteilt, um die Geschwindigkeit zu erhöhen</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Die Daten werden ausschließlich auf einer Festplatte gespeichert</button>
+                </div>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
+            </div>
+       
+        
+            </div>
+             <div id="i4" class="border rounded p-5">
+            <div id="t4">
+                <p>Welche Speichertechnik verwendet RAID 1?</p>
+            </div>
+            <div id="q4">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Spiegelung (Mirroring)</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Parität (Parity)</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Komprimierung</button>
+                </div>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
             </div>
         </div>
-    </div>
+
+       
+             <div id="i5" class="border rounded p-5">
+            <div id="t5">
+                <p>Wie viele Festplatten benötigt man mindestens für RAID 5?</p>
+            </div>
+            <div id="q5">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">2 Festplatten</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">4 Festplatten</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">3 Festplatten</button>
+                </div>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
+            </div>
+        
+ </div>
+</div>
+
     <!-- Externe Links -->
     <div class="container py-4">
         <h2>Weiterführende Links</h2>

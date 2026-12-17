@@ -141,47 +141,103 @@
         </p>
     </div>
 
+   
+      <!-- Multiple Choice  -->
     <div class="container py-4 border rounded p-5">
         <h2>Fragen</h2>
         <div id="i1" class="border rounded p-5">
             <div id="t1">
-                <p>Hier kommt die Frage hin.</p>
+                <p>Was sollte vor dem Öffnen eines Computers dokumentiert werden?</p>
             </div>
             <div id="q1">
-                <div>
+                <div class="btn-group-vertical">
                     <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">One</button>
+                        onclick="toggleClass(this)">Die Verkabelung und die Belegung der Steckplätze sollten fotografiert werden</button>
                     <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Two</button>
+                        onclick="toggleClass(this)">Nur die Farbe des Gehäuses sollte notiert werden</button>
                     <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Three</button>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Four</button>
+                        onclick="toggleClass(this)">Es müssen alle Programme gelöscht werden</button>
                 </div>
-                <p class="q-text">Text</p>
-                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
             </div>
         </div>
+
         <div id="i2" class="border rounded p-5">
             <div id="t2">
-                <p>Hier kommt die Frage hin.</p>
+                <p>Warum sollte vor einem Hardwareaustausch ein aktuelles Backup geprüft werden</p>
             </div>
             <div id="q2">
-                <div>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">One</button>
+                <div class="btn-group-vertical">
                     <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Two</button>
+                        onclick="toggleClass(this)">Damit der Computer schneller startet</button>
                     <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Three</button>
+                        onclick="toggleClass(this)">Damit die neue Hardware automatisch erkannt wird</button>
                     <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Four</button>
+                        onclick="toggleClass(this)">Damit vorhandene Daten bei Problemen nicht verloren gehen</button>
                 </div>
-                <p class="q-text">Text</p>
-                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
             </div>
         </div>
+        
+            <div id="i3" class="border rounded p-5">
+            <div id="t3">
+                <p>Warum verwendet man ein ESD-Armband?</p>
+            </div>
+            <div id="q3">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Um die Temperatur der Bauteile zu messen</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Um elektrostatische Entladungen zu verhindern</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Um die Stromversorgung des Computers zu verbessern</button>
+                </div>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
+            </div>
+        </div>
+ 
+         <div id="i4" class="border rounded p-5">
+            <div id="t4">
+                <p>Was sollte vor dem Austausch einer Hardwarekomponente geprüft werden?</p>
+            </div>
+            <div id="q4">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Die Kompatibilität, beispielsweise Sockel, Formfaktor, Leistung und Kühlung</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Nur die Farbe des Bauteils</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Ausschließlich das Alter des Computers.</button>
+                </div>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
+            </div>
+        </div>
+
+          <div id="i5" class="border rounded p-5">
+            <div id="t5">
+                <p>Was gehört zum Funktionstest nach dem Austausch einer Komponente?</p>
+            </div>
+            <div id="q5">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Nur das Gehäuse auf Kratzer überprüfen</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Den Computer direkt wieder ausschalten</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Betriebssystemstart, Treiber, Temperaturen und Stabilität überprüfen</button>
+                </div>
+                <br><br>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfe</button>
+            </div>
+        </div>
+
+
     </div>
+
     <!-- Externe Links -->
     <div class="container py-4">
         <h2>Weiterführende Links</h2>
