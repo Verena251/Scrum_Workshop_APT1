@@ -1,219 +1,230 @@
 <!DOCTYPE html>
 <html lang="de">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>AP1-Lernseite</title>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-        <link rel="stylesheet" href="../css/stylesheet.css">
-    </head>
-    <body>
-        <!-- Hier ist der Header       -->
-        <nav class="navbar navbar-expand-lg navbar-light bg-light">
-            <a class="navbar-brand" href="#">Tools 2.0</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
-                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                <div class="navbar-nav">
-                    <a class="nav-item nav-link active" href="../index.html">Home <span class="visually-hidden">(current)</span></a>
-                    <a class="nav-item nav-link" href="#">Thema_1</a>
-                    <a class="nav-item nav-link" href="#">Thema_2</a>
-                    <a class="nav-item nav-link" href="#">Thema_3</a>
-                </div>
-            </div>
-        </nav>
-        <!-- Title-->
-        <div class="container py-4 border-bottom">
-            <h1>Schnittstellen</h1>
-        </div>
-        <!-- Content-->
-        <div class="container py-4 border rounded p-5">
-            <h2>Video - Übersicht</h2>
-            <div class="container py-4">
-                <div class="table-responsive border rounded-3">
-                    <table class="table table-striped table-hover align-middle mb-0">
-                        <thead class="table-dark">
-                            <tr>  
-                                <th>Schnittstelle</th>
-                                <th>Signal</th>
-                                <th>Ton</th>
-                                <th>Typische Anwendung</th>
-                                <th>Anmerkung</th>
-                            </tr>
-                        </thead>  
-                        <tbody>
-                            <tr>
-                                <td>VGA</td>
-                                <td>Analog</td>
-                                <td>Nein</td>
-                                <td>Altgeräte, Beamer</td>
-                                <td>Nur Bild, störanfällig bei Länge</td>
-                            </tr>
-                            <tr>
-                                <td>DVI-D</td>
-                                <td>Digital</td>
-                                <td>Nein</td>
-                                <td>Monitor, Altprojektor</td>
-                                <td>Single/Dual Link</td>
-                            </tr>
-                            <tr>
-                                <td>DVI-I</td>
-                                <td>Digital + Analog</td>
-                                <td>Nein</td>
-                                <td>Adapter auf VGA möglich</td>
-                                <td>18+5 / 24+5</td>
-                            </tr>
-                            <tr>
-                                <td>HDMI</td>
-                                <td>Digital</td>
-                                <td>Ja</td>
-                                <td>TV, Beamer, Konsole</td>
-                                <td>HDMI 2.1:8K@60 / 4K@120 (nach Spezifikationen)</td>
-                            </tr>
-                            <tr>
-                                <td>Displayport</td>
-                                <td>Digital</td>
-                                <td>Ja</td>
-                                <td>Monitor, Docking</td>
-                                <td>MST / Daisy Chain möglich</td>
-                            </tr>
-                            <tr>
-                                <td>USB-C (DP Alt Mode)</td>
-                                <td>Digital</td>
-                                <td>Ja</td>
-                                <td>Laptops, Docks</td>
-                                <td>Prüfen, ob der Port Alt Mode unterstützt</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AP1-Lernseite</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/stylesheet.css">
+</head>
+
+<body>
+    <!-- Hier ist der Header       -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#">Tools 2.0</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+                <a class="nav-item nav-link active" href="../index.html">Home <span
+                        class="visually-hidden">(current)</span></a>
+                <a class="nav-item nav-link" href="#">Thema_1</a>
+                <a class="nav-item nav-link" href="#">Thema_2</a>
+                <a class="nav-item nav-link" href="#">Thema_3</a>
             </div>
         </div>
-        <div class="container py-4 border rounded p-5">
-            <h2>Interne Speicher-Schnittstellen</h2>
-            <div class="container py-4">
-                <div class="table-responsive border rounded-3">
-                    <table class="table table-striped table-hover align-middle mb-0">
-                        <thead class="table-dark">
-                            <tr>  
-                                <th>Schnittstelle</th>
-                                <th>Praktische Rate</th>
-                                <th>Besonderheit</th>
-                            </tr>
-                        </thead>  
-                        <tbody>
-                            <tr>
-                                <td>SATA III</td>
-                                <td>ca. 600 MB/s</td>
-                                <td>1 Gerät pro Port, Kabel max. 1m</td>
-                            </tr>
-                            <tr>
-                                <td>SAS</td>
-                                <td>je nach Generation deutlich höher</td>
-                                <td>Dual Port, Vollduplex, Server</td>
-                            </tr>
-                            <tr>
-                                <td>NVMe über PCIe 3.0 x4</td>
-                                <td>ca. 4 GB/s</td>
-                                <td>Deutlich höhere IOPS als SATA</td>
-                            </tr>
-                            <tr>
-                                <td>NVMe über PCIe 4.0 x4</td>
-                                <td>ca. 8 GB/s</td>
-                                <td>-</td>
-                            </tr>
-                            <tr>
-                                <td>NVMe über PCIe 5.0 x4</td>
-                                <td>ca. 16 GB/s</td>
-                                <td>Braucht Kühlung</td>
-                            </tr>
-                            <tr>
-                                <td>M.2</td>
-                                <td>-</td>
-                                <td>Nur Bauform, Protokoll offen (SATA oder NVMe)</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-            <p><strong><em>Prüfungsfalle: M.2 ist ein Format, kein Protokoll. Eine M.2-SSD kann SATA (ca. 600 MB/s) oder NVMe (mehrere GB/s) sein!</em></strong></p>
-        </div>
-        <div class="container py-4 border rounded p-5">
-            <h2>Weitere Schnittstellen im Arbeitsplatzkontext</h2>
-            <div class="container py-4">
-                <div class="table-responsive border rounded-3">
-                    <table class="table table-striped table-hover align-middle mb-0">
-                        <thead class="table-dark">
-                            <tr>  
-                                <th>Schnittstelle</th>
-                                <th>Zweck</th>
-                            </tr>
-                        </thead>  
-                        <tbody>
-                            <tr>
-                                <td>RJ45 / Ethernet</td>
-                                <td>Netzwerk, 1/2,5/10 GBit/s gängig</td>
-                            </tr>
-                            <tr>
-                                <td>SFP / SFP+</td>
-                                <td>Glasfaser oder DAC-Module für Switches und Server</td>
-                            </tr>
-                            <tr>
-                                <td>S/PDIF</td>
-                                <td>Digitalaudio</td>
-                            </tr>
-                            <tr>
-                                <td>USB-C Power Delivery</td>
-                                <td>Laden über das Kabel, Leistung in Watt relevant</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </div>
-        <div class="container py-4 border rounded p-5">
-            <h2>Fragen</h2>
-            <div id="i1" class="border rounded p-5">
-                <div id="t1">
-                    <p>Hier kommt die Frage hin.</p>
-                </div>
-                <div id="q1">
-                    <div>
-                        <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">One</button>
-                        <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">Two</button>
-                        <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">Three</button>
-                        <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">Four</button>
-                    </div>
-                    <p class="q-text">Text</p>
-                    <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
-                </div>
-            </div>
-            <div id="i2" class="border rounded p-5">
-                <div id="t2">
-                    <p>Hier kommt die Frage hin.</p>
-                </div>
-                <div id="q2">
-                    <div>
-                        <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">One</button>
-                        <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">Two</button>
-                        <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">Three</button>
-                        <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">Four</button>
-                    </div>
-                    <p class="q-text">Text</p>
-                    <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
-                </div>
-            </div>
-        </div>
-        <!-- Externe Links -->
+    </nav>
+    <!-- Title-->
+    <div class="container py-4 border-bottom">
+        <h1>Schnittstellen</h1>
+    </div>
+    <!-- Content-->
+    <div class="container py-4 border rounded p-5">
+        <h2>Video - Übersicht</h2>
         <div class="container py-4">
-            <h2>Weiterführende Links</h2>
-            <div class="list-group">
-                <a href="#" class="list-group-item list-group-item-action">TOOLS</a>
-                <a href="#" class="list-group-item list-group-item-action">YouTube</a>
+            <div class="table-responsive border rounded-3">
+                <table class="table table-striped table-hover align-middle mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Schnittstelle</th>
+                            <th>Signal</th>
+                            <th>Ton</th>
+                            <th>Typische Anwendung</th>
+                            <th>Anmerkung</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>VGA</td>
+                            <td>Analog</td>
+                            <td>Nein</td>
+                            <td>Altgeräte, Beamer</td>
+                            <td>Nur Bild, störanfällig bei Länge</td>
+                        </tr>
+                        <tr>
+                            <td>DVI-D</td>
+                            <td>Digital</td>
+                            <td>Nein</td>
+                            <td>Monitor, Altprojektor</td>
+                            <td>Single/Dual Link</td>
+                        </tr>
+                        <tr>
+                            <td>DVI-I</td>
+                            <td>Digital + Analog</td>
+                            <td>Nein</td>
+                            <td>Adapter auf VGA möglich</td>
+                            <td>18+5 / 24+5</td>
+                        </tr>
+                        <tr>
+                            <td>HDMI</td>
+                            <td>Digital</td>
+                            <td>Ja</td>
+                            <td>TV, Beamer, Konsole</td>
+                            <td>HDMI 2.1:8K@60 / 4K@120 (nach Spezifikationen)</td>
+                        </tr>
+                        <tr>
+                            <td>Displayport</td>
+                            <td>Digital</td>
+                            <td>Ja</td>
+                            <td>Monitor, Docking</td>
+                            <td>MST / Daisy Chain möglich</td>
+                        </tr>
+                        <tr>
+                            <td>USB-C (DP Alt Mode)</td>
+                            <td>Digital</td>
+                            <td>Ja</td>
+                            <td>Laptops, Docks</td>
+                            <td>Prüfen, ob der Port Alt Mode unterstützt</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </div>
-        <script src="../js/script_multiple_choice.js"></script>
-    </body>
+    </div>
+    <div class="container py-4 border rounded p-5">
+        <h2>Interne Speicher-Schnittstellen</h2>
+        <div class="container py-4">
+            <div class="table-responsive border rounded-3">
+                <table class="table table-striped table-hover align-middle mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Schnittstelle</th>
+                            <th>Praktische Rate</th>
+                            <th>Besonderheit</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>SATA III</td>
+                            <td>ca. 600 MB/s</td>
+                            <td>1 Gerät pro Port, Kabel max. 1m</td>
+                        </tr>
+                        <tr>
+                            <td>SAS</td>
+                            <td>je nach Generation deutlich höher</td>
+                            <td>Dual Port, Vollduplex, Server</td>
+                        </tr>
+                        <tr>
+                            <td>NVMe über PCIe 3.0 x4</td>
+                            <td>ca. 4 GB/s</td>
+                            <td>Deutlich höhere IOPS als SATA</td>
+                        </tr>
+                        <tr>
+                            <td>NVMe über PCIe 4.0 x4</td>
+                            <td>ca. 8 GB/s</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>NVMe über PCIe 5.0 x4</td>
+                            <td>ca. 16 GB/s</td>
+                            <td>Braucht Kühlung</td>
+                        </tr>
+                        <tr>
+                            <td>M.2</td>
+                            <td>-</td>
+                            <td>Nur Bauform, Protokoll offen (SATA oder NVMe)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <p><strong><em>Prüfungsfalle: M.2 ist ein Format, kein Protokoll. Eine M.2-SSD kann SATA (ca. 600 MB/s) oder
+                    NVMe (mehrere GB/s) sein!</em></strong></p>
+    </div>
+    <div class="container py-4 border rounded p-5">
+        <h2>Weitere Schnittstellen im Arbeitsplatzkontext</h2>
+        <div class="container py-4">
+            <div class="table-responsive border rounded-3">
+                <table class="table table-striped table-hover align-middle mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Schnittstelle</th>
+                            <th>Zweck</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>RJ45 / Ethernet</td>
+                            <td>Netzwerk, 1/2,5/10 GBit/s gängig</td>
+                        </tr>
+                        <tr>
+                            <td>SFP / SFP+</td>
+                            <td>Glasfaser oder DAC-Module für Switches und Server</td>
+                        </tr>
+                        <tr>
+                            <td>S/PDIF</td>
+                            <td>Digitalaudio</td>
+                        </tr>
+                        <tr>
+                            <td>USB-C Power Delivery</td>
+                            <td>Laden über das Kabel, Leistung in Watt relevant</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="container py-4 border rounded p-5">
+        <h2>Fragen</h2>
+        <div id="i1" class="border rounded p-5">
+            <div id="t1">
+                <p>Hier kommt die Frage hin.</p>
+            </div>
+            <div id="q1">
+                <div>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">One</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Two</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Three</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Four</button>
+                </div>
+                <p class="q-text">Text</p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+            </div>
+        </div>
+            <div id="q2">
+                <div>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">One</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Two</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">Three</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">Four</button>
+                </div>
+                <p class="q-text">Text</p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+            </div>
+        </div>
+    </div>
+    <!-- Externe Links -->
+    <div class="container py-4">
+        <h2>Weiterführende Links</h2>
+        <div class="list-group">
+            <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-tools me-2"></i>TOOLS</a>
+            <a href="#" class="list-group-item list-group-item-action"><i class="bi bi-youtube me-2"></i>YouTube</a>
+        </div>
+    </div>
+    <script src="../js/script_multiple_choice.js"></script>
+</body>
+
 </html>
