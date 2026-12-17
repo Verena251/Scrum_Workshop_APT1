@@ -183,33 +183,81 @@
         <h2>Fragen</h2>
         <div id="i1" class="border rounded p-5">
             <div id="t1">
-                <p>Hier kommt die Frage hin.</p>
+                <p>Welche Aussage über HDMI ist richtig?</p>
             </div>
             <div id="q1">
-                <div>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">One</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Two</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Three</button>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Four</button>
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">A) HDMI
+                        überträgt ausschließlich Bildsignale.</button>
+                    <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">B) HDMI
+                        kann Bild und Ton übertragen.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">C) HDMI
+                        wird ausschließlich für Netzwerkverbindungen verwendet.</button>
                 </div>
                 <p class="q-text">Text</p>
                 <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
             </div>
         </div>
+        <div id="i2" class="border rounded p-5">
+            <div id="t2">
+                <p>Was ist M.2?</p>
+            </div>
             <div id="q2">
-                <div>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">One</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Two</button>
-                    <button type="button" class="btn btn-primary question wrong"
-                        onclick="toggleClass(this)">Three</button>
-                    <button type="button" class="btn btn-primary question correct"
-                        onclick="toggleClass(this)">Four</button>
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">A) Eine
+                        Bauform für SSDs, die SATA oder NVMe verwenden können.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">B) Ein
+                        Betriebssystem für Computer.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">C) Ein
+                        spezieller Arbeitsspeicher für Grafikkarten.</button>
+                </div>
+                <p class="q-text">Text</p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+            </div>
+        </div>
+        <div id="i3" class="border rounded p-5">
+            <div id="t3">
+                <p>Wofür wird ein RJ45-Anschluss hauptsächlich verwendet?</p>
+            </div>
+            <div id="q3">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">A) Für die
+                        Übertragung von Audiosignalen.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">B) Für den
+                        Anschluss eines Monitors.</button>
+                    <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">C) Für
+                        Netzwerkverbindungen über Ethernet.</button>
+                </div>
+                <p class="q-text">Text</p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+            </div>
+        </div>
+        <div id="i4" class="border rounded p-5">
+            <div id="t4">
+                <p>Welche Eigenschaft besitzt VGA?</p>
+            </div>
+            <div id="q4">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">A) Es
+                        überträgt analoge Bildsignale ohne Ton.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">B) Es
+                        überträgt digitale Bild- und Tonsignale.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">C) Es wird
+                        hauptsächlich für Netzwerkverbindungen verwendet.</button>
+                </div>
+                <p class="q-text">Text</p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
+            </div>
+        </div>
+        <div id="i5" class="border rounded p-5">
+            <div id="t5">
+                <p>Was ermöglicht DisplayPort mit der MST-Funktion?</p>
+            </div>
+            <div id="q5">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">A) Das Aufladen eines Laptops.</button>
+                    <button type="button" class="btn btn-primary question wrong" onclick="toggleClass(this)">B) Die Verbindung mit einem WLAN-Netzwerk.</button>
+                    <button type="button" class="btn btn-primary question correct" onclick="toggleClass(this)">C) Den Anschluss mehrerer Monitore über eine Verbindung (Daisy Chain).</button>
                 </div>
                 <p class="q-text">Text</p>
                 <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Submit</button>
