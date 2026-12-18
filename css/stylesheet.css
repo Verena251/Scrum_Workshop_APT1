@@ -1,0 +1,88 @@
+body {
+    background-color:  #F4F1DE !important;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+/* Farbdesign:
+schieferblau: #3D405B (Textfarbe)
+dunkles Petrol: #264653 (Headerfarbe)
+helles Petrol: #2A9D8F (Buttonfarbe)
+sandgelb: #E9C46A (Hervorhebung)
+cremeweiß: #F4F1DE (Hintergrundfarbe)
+*/  
+
+/*
+Passt das Design vom Header an
+*/
+.navbar {
+    background-color: #264653 !important;
+    .navbar-brand {
+        color: #FFFFFF !important;
+        margin-left: 20px !important;
+    }
+    .nav-item {
+        color: #FFFFFF !important;
+    }
+}
+
+/*
+Passt die alle Kacheln an
+*/
+.card {
+    background-color: #FFFFFF !important;
+    color: #264653 !important;
+    border: none !important;
+    border-top: 10px solid #2A9D8F  !important;
+    border-radius: 12px !important;
+    overflow: hidden !important; 
+    min-height: 150px;
+    .btn {
+        background-color: #2A9D8F !important;
+        color: #FFFFFF !important;
+    }   
+}
+
+/*
+Passt einen der Bootstrap-Buttons an
+*/
+.btn-primary {
+    background-color: #2A9D8F !important;
+    color: #FFFFFF !important;
+}
+
+/*
+Sorgt dafür, dass in eine Row genau 3 Elemente visuell hineinpassen 
+*/
+.col-sm-6 {
+    width: 33%;
+}
+
+/*
+Passt das Design für die Button-Group der Multiple-Choice-Fragen an
+*/
+.btn-group-vertical {
+    gap: 10px;
+}
+
+/*
+Passt das Design der Buttons der Multiple-Choice-Fragen an
+*/
+.question {
+    border: none;
+    text-align: left;
+}
+
+/*
+Design für die 3 Buttons im thema_template.html
+*/
+.link_1 {
+    background-color: #FF0000 !important;
+    color: white;
+}
+.link_2 {
+    background-color: #405DE6;
+    color: white;
+}
+.link_3 {
+    background-color: #833AB4
+}

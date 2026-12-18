@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speichermedien</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="../css/stylesheet.css">
+</head>
+
+<body>
+    <!-- Hier ist der Header       -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#">Hammer 1.0</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+            aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+            <div class="navbar-nav">
+                <a class="nav-item nav-link active" href="../index.html">Home <span
+                        class="visually-hidden">(current)</span></a>
+                <a class="nav-item nav-link" href="../themen/thema_technik_und_hardware.html">Technik / Hardware</a>
+                <a class="nav-item nav-link" href="#">Thema_2</a>
+                <a class="nav-item nav-link" href="#">Thema_3</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Title-->
+    <div class="container py-4 border-bottom">
+        <h1>Speichermedien</h1>
+    </div>
+    <!-- Content-->
+    <div class="container py-4 border rounded p-5">
+        <h2>Klassifikation</h2>
+        <p>Unter den Speichermedien gibt es zum einen die flüchtigen z.B. SRAM (Cache), DRAM/DDR (RAM) und die nicht
+            flüchtigen z.B. magnetische Speicher (HDDs), elektrische (SSDs) und optische (CDs, DVDs)</p>
+    </div>
+    <div class="container py-4 border rounded p-5">
+        <h2>Datenspeicher</h2>
+        <p>Der Datenspeicher dient der langfristigen Speicherung von Daten und Programmen.</p>
+        <b>HDD (Hard Disk Drive)</b>
+        <p>Mechanische Festplatte mit magnetischen Platten</p>
+        <em>Vorteile:</em> Günstig, hohe Speicherkapazität<br>
+        <em>Nachteile:</em> Langsam, empfindlich gegen Erschütterungen</p>
+
+        <b>SSD (Solid State Drive)</b>
+        <p>Speicherchips ohne bewegliche Teile</p>
+        <em>Vorteile:</em> Schnell, robust, leise<br>
+        <em>Nachteile:</em> Teurer als HDD, begrenzte Schreibzyklen</p>
+
+        <b>Flash-Speicher</b>
+        <p>Speichertechnologie für SSDs, USB-Sticks, SD-Karten</p>
+        <em>Arten:</em> NAND-Flash (günstig, langlebig) und NOR-Flash (schnell, für Firmware)</p>
+    </div>
+    <div class="container py-4 border rounded p-5">
+        <h2>Optische Medien</h2>
+        <p>Wechselbare Datenträger – meist Scheiben aus Polycarbonat –, auf denen Daten per Laser geschrieben und berührungslos gelesen werden</p>
+        <em>gängige Formate</em> CD, DVD, Blu-ray Disc</p>
+    </div>
+    <div class="container py-4 border rounded p-5">
+        <h2>Wechselmedien</h2>
+         <p>Austauschbare, mobile Speichermedien, die nicht fest im Gerät verbaut sind und sich zum Speichern, Transportieren oder Sichern von Daten an- und abstecken bzw. entnehmen lassen</p>
+        <em>gängige Formate</em> USB-Stick, SD-Karte, NAS, SAN</p>
+        <div class="container py-4">
+            <!-- Hier kann das <div class="table-responsive border rounded-3"> rein -->
+        </div>
+    </div>
+
+      <!-- Multiple Choice  -->
+    <div class="container py-4 border rounded p-5">
+        <h2>Fragen</h2>
+        <div id="i1" class="border rounded p-5">
+            <div id="t1">
+                <p>Wofür wird NOR-Flash hauptsächlich eingesetzt?</p>
+            </div>
+            <div id="q1">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">A) Zur Speicherung großer Videodateien</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">B) Für Firmware</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">C) Als mechanischer Festplattenspeicher.</button>
+                </div>
+                <p class="q-text"></p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfen</button>
+            </div>
+        </div>
+
+        <div id="i2" class="border rounded p-5">
+            <div id="t2">
+                <p>Wie werden Daten bei optischen Speichermedien gelesen?</p>
+            </div>
+            <div id="q2">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">A) Berührungslos mithilfe eines Lasers</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">B) Durch magnetische Schreibköpfe</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">C) Durch elektrische Kontakte auf der Speicheroberfläche</button>
+                </div>
+                <p class="q-text"></p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfen</button>
+            </div>
+        </div>
+        
+              <div id="i3" class="border rounded p-5">
+            <div id="t3">
+                <p>Was ist ein Vorteil einer HDD</p>
+            </div>
+            <div id="q3">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">A) Sie ist grundsätzlich schneller als eine SSD</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">B) Sie bietet viel Speicherkapazität zu einem günstigen Preis</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">C) Sie besitzt keine beweglichen Teile.</button>
+                </div>
+                <p class="q-text"></p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfen</button>
+            
+        </div>
+
+       </div>
+              <div id="i4" class="border rounded p-5">
+            <div id="t4">
+                <p>Was ist ein Vorteil einer SSD gegenüber einer HDD?</p>
+            </div>
+            <div id="q4">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">A) Sie ist schneller, robuster und leiser</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">B) Sie ist immer günstiger</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">C) Sie speichert Daten ausschließlich magnetisch</button>
+                </div>
+                <p class="q-text"></p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfen</button>
+            </div>
+ 
+             </div>
+              <div id="i5" class="border rounded p-5">
+            <div id="t5">
+                <p>Welche der folgenden Möglichkeiten gehört zu den optischen Speichermedien?</p>
+            </div>
+            <div id="q5">
+                <div class="btn-group-vertical">
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">A) USB-Stick</button>
+                    <button type="button" class="btn btn-primary question wrong"
+                        onclick="toggleClass(this)">B) SSD</button>
+                    <button type="button" class="btn btn-primary question correct"
+                        onclick="toggleClass(this)">C) Blu-ray Disc</button>
+                </div>
+                <p class="q-text"></p>
+                <button type="button" class="btn btn-primary q-sub" onclick="submitAnswer(this)">Prüfen</button>
+            </div>
+       
+</div>
+    <!-- Externe Links -->
+    <div class="container py-4">
+        <h2>Weiterführende Links</h2>
+        <div class="list-group">
+            <a href="https://ap1-trainer-pro.de/" class="list-group-item list-group-item-action"><i class="bi bi-tools me-2"></i>AP1 Trainer</a>
+            <a href="https://www.youtube.com/watch?v=M6UapnUrZSk" class="list-group-item list-group-item-action"><i class="bi bi-youtube me-2"></i>YouTube</a>
+        </div>
+    </div>
+    <script src="../js/script_multiple_choice.js"></script>
+</body>
+
+</html>
