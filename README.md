@@ -1,4 +1,4 @@
-# Scrum_Workshop_APT1
+# Scrum_Workshop_APT1 - Hammer 1.0
 ## Ursprung
 Angefangen als Prototype während des Scrum-Workshops durch 2 Anwendungsentwickler und 3 Systemintegratoren.
 
