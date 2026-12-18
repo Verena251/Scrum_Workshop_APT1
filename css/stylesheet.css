@@ -3,22 +3,6 @@ body {
     font-family: "Trebuchet MS", sans-serif;
 }
 
-/*
-Design für die 3 Buttons im thema_template.html
-*/
-.link_1 {
-    background-color: #FF0000;
-    color: white;
-}
-.link_2 {
-    background-color: #405DE6;
-    color: white;
-}
-.link_3 {
-    background-color: #833AB4
-}
-
-
 /* Farbdesign:
 schieferblau: #3D405B (Textfarbe)
 dunkles Petrol: #264653 (Headerfarbe)
@@ -86,4 +70,19 @@ Passt das Design der Buttons der Multiple-Choice-Fragen an
 .question {
     border: none;
     text-align: left;
+}
+
+/*
+Design für die 3 Buttons im thema_template.html
+*/
+.link_1 {
+    background-color: #FF0000 !important;
+    color: white;
+}
+.link_2 {
+    background-color: #405DE6;
+    color: white;
+}
+.link_3 {
+    background-color: #833AB4
 }
